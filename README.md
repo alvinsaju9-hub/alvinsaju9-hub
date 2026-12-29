@@ -4,7 +4,9 @@
 
 [**Visit my portfolio ↗**](https://alvinsaju9-hub.github.io/)
 
-I build Python tools and study application security in Jaipur, India. My current focus is how developers can review AI-generated code before they decide to run it.
+I’m based in Jaipur, India, and I’m learning Python while exploring other programming languages. I’m especially interested in how developers can review AI-generated code before running it.
+
+I’ll give every project my best. For me, that means testing edge cases, writing documentation people can follow and using feedback to improve my work.
 
 ## [AutoRefactor AI](https://github.com/alvinsaju9-hub/AutoRefactor-AI)
 
