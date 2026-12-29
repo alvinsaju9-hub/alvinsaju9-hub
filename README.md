@@ -1,19 +1,30 @@
-# Hi, I'm Alvin Saju 👋
+# Alvin Saju
 
-I’m learning application security by building Python tools. One question behind my latest project is **how can you review an AI-generated fix without running it first?**
+I build Python tools and study application security in Jaipur, India. My current focus is how developers can review AI-generated code before they decide to run it.
 
 ## [AutoRefactor AI](https://github.com/alvinsaju9-hub/AutoRefactor-AI)
 
-A Streamlit app that shows suggested Python fixes as a line-by-line diff. You can inspect each change and download the suggestion as text.
+[![Python checks](https://github.com/alvinsaju9-hub/AutoRefactor-AI/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/alvinsaju9-hub/AutoRefactor-AI/actions/workflows/checks.yml) · Python 3.12 · Streamlit · Groq
 
-The first version ran generated code automatically. I moved testing out of the web app so that reviewing a suggestion never triggers execution. The separate local runner is for trusted files only.
+The first version ran suggested fixes automatically. I separated the preview from the test runner so a developer can inspect a patch without executing it.
 
-[See an example](https://github.com/alvinsaju9-hub/AutoRefactor-AI#example) · [Explore the security changes](https://github.com/alvinsaju9-hub/AutoRefactor-AI/commit/8949263f13ada8c9096bb50571d9d6a1d952ee17) · [View automated checks](https://github.com/alvinsaju9-hub/AutoRefactor-AI/actions/workflows/checks.yml)
+**A small example** from the app’s score calculator
 
-## What I’m learning
+```diff
+- avg = sum(numbers) / len(numbers)
++ avg = sum(numbers) / len(numbers) if numbers else 0.0
+```
 
-- **Python testing** — checking timeout and error handling with mocks
-- **Application security** — understanding what subprocess limits protect and where isolation is needed
-- **Linux and networking** — building a foundation for defensive security
+This handles an empty list. What happens if the score has no title? The [case study](https://github.com/alvinsaju9-hub/AutoRefactor-AI/blob/main/docs/security-design.md) walks through that question and the limits of automated checks.
 
-`Python 3.12` · `Streamlit` · `pytest` · `GitHub Actions` · `Groq API`
+[Explore the code](https://github.com/alvinsaju9-hub/AutoRefactor-AI/blob/main/app.py) · [Read the security changes](https://github.com/alvinsaju9-hub/AutoRefactor-AI/commit/8949263f13ada8c9096bb50571d9d6a1d952ee17) · [Try the app locally](https://github.com/alvinsaju9-hub/AutoRefactor-AI#quick-start)
+
+## What I’m practicing
+
+| Area | Example from my work |
+| --- | --- |
+| Python testing | [Simulating timeouts and failures without running submitted code](https://github.com/alvinsaju9-hub/AutoRefactor-AI/blob/main/test_runner_policy.py) |
+| File handling | [Testing UTF-8 input, byte limits and cleanup](https://github.com/alvinsaju9-hub/AutoRefactor-AI/blob/main/test_runner_files.py) |
+| Application security | [Documenting what a local process can still access](https://github.com/alvinsaju9-hub/AutoRefactor-AI/blob/main/SECURITY.md) |
+
+I’m also learning Linux and networking fundamentals for defensive security.
