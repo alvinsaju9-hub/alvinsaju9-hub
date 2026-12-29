@@ -31,6 +31,12 @@ A lightweight Python tool that compares folder snapshots. It finds added, change
 
 [Try the Windows demo](https://github.com/alvinsaju9-hub/FileWatch-Lite#try-it-on-windows) · [Read the tests](https://github.com/alvinsaju9-hub/FileWatch-Lite/blob/main/test_filewatch.py)
 
+## Try it in your browser
+
+[FileWatch Lite demo](https://alvinsaju9-hub.github.io/#filewatch-demo) · [Python review quiz](https://alvinsaju9-hub.github.io/#python-quiz)
+
+Compare sample folder snapshots or predict the output of four Python snippets. Both demos run in the browser without uploading files or running Python.
+
 ## What I’m practicing
 
 | Area | Example from my work |
