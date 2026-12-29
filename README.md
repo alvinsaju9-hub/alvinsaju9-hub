@@ -1,4 +1,8 @@
+<a href="https://alvinsaju9-hub.github.io/"><img align="right" src="https://raw.githubusercontent.com/alvinsaju9-hub/alvinsaju9-hub.github.io/main/alvin-saju.png" width="96" alt="Alvin Saju monogram"></a>
+
 # Alvin Saju
+
+[**Visit my portfolio ↗**](https://alvinsaju9-hub.github.io/)
 
 I build Python tools and study application security in Jaipur, India. My current focus is how developers can review AI-generated code before they decide to run it.
 
