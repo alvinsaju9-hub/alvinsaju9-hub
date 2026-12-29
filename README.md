@@ -33,9 +33,10 @@ A lightweight Python tool that compares folder snapshots. It finds added, change
 
 ## Try it in your browser
 
-[FileWatch Lite demo](https://alvinsaju9-hub.github.io/#filewatch-demo) · [Python review quiz](https://alvinsaju9-hub.github.io/#python-quiz)
+- [FileWatch Lite demo](https://alvinsaju9-hub.github.io/#filewatch-demo) — Toggle sample edits and see why copying a file creates a new path even when its contents match.
+- [Python review quiz](https://alvinsaju9-hub.github.io/#python-quiz) — Predict six outcomes, check each explanation and review missed answers before retrying.
 
-Compare sample folder snapshots or predict the output of four Python snippets. Both demos run in the browser without uploading files or running Python.
+Both demos run in the browser without uploading files or running Python.
 
 ## What I’m practicing
 
