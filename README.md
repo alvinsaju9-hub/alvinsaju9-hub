@@ -29,6 +29,8 @@ This fixes the crash when the list is empty. The example still fails if the titl
 
 Change “one” to “two” in a text file and the size stays the same. FileWatch Lite can still spot the edit because it compares file hashes. I built it with Python’s standard library, so you don’t need to install extra packages.
 
+I found a case where FileWatch could say “No changes” after an edit. If a snapshot listed the same path twice, Python kept only the last hash. [Here’s how to reproduce the case](https://github.com/alvinsaju9-hub/FileWatch-Lite#duplicate-paths) and see why FileWatch now rejects that snapshot.
+
 [Try the Windows demo](https://github.com/alvinsaju9-hub/FileWatch-Lite#try-it-on-windows) · [Read the tests](https://github.com/alvinsaju9-hub/FileWatch-Lite/blob/main/test_filewatch.py)
 
 ## Try these in your browser
