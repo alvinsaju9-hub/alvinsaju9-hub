@@ -1,12 +1,21 @@
-<a href="https://alvinsaju9-hub.github.io/"><img align="right" src="https://raw.githubusercontent.com/alvinsaju9-hub/alvinsaju9-hub.github.io/main/alvin-saju.png" width="96" alt="Alvin Saju monogram"></a>
+<a href="https://alvinsaju9-hub.github.io/#showcase"><img align="right" src="https://raw.githubusercontent.com/alvinsaju9-hub/alvinsaju9-hub.github.io/main/assets/as-workshop-mark.svg" width="112" alt="AS Workshop — original Alvin Saju monogram"></a>
 
 # Hi, I’m Alvin Saju
 
-[**Visit my portfolio ↗**](https://alvinsaju9-hub.github.io/)
+[**Open my AS Workshop ↗**](https://alvinsaju9-hub.github.io/#showcase) · [All downloads and setup guides](https://alvinsaju9-hub.github.io/#showcase)
 
 I’m from Jaipur, India. I’m learning Python and AI, and I’m exploring other programming languages too. My main interest right now is application security.
 
 I want my projects to be easy to try. I write down the steps, include a small example and add tests for things that can go wrong.
+
+## On my workbench
+
+| Project | Why I made it | Try or download |
+| --- | --- | --- |
+| AutoRefactor AI | Read an AI fix before trusting it. | [Demo](https://alvinsaju9-hub.github.io/#autorefactor-demo) · [Source ZIP](https://github.com/alvinsaju9-hub/AutoRefactor-AI/archive/refs/heads/main.zip) |
+| FileWatch Lite | Catch small edits using hashes. | [Demo](https://alvinsaju9-hub.github.io/#filewatch-demo) · [Source ZIP](https://github.com/alvinsaju9-hub/FileWatch-Lite/archive/refs/heads/main.zip) |
+| AS Game Guard Lite | Make stock navigation settings easier to reach while gaming. | [APK, 20.5 KB](https://alvinsaju9-hub.github.io/downloads/ASGameGuardLite-v1.0.0.apk) · [Setup](https://alvinsaju9-hub.github.io/#gameguard) |
+| AS Utility Lite | Bring everyday Android controls into one small dashboard. | [Source ZIP](https://github.com/alvinsaju9-hub/AS-Utility-Lite/archive/refs/heads/main.zip) · [Details](https://alvinsaju9-hub.github.io/#utility) |
 
 ## [AutoRefactor AI](https://github.com/alvinsaju9-hub/AutoRefactor-AI)
 
@@ -32,6 +41,10 @@ A tiny, free Android helper for reducing accidental game exits using built-in ph
 
 [Download APK](https://alvinsaju9-hub.github.io/downloads/ASGameGuardLite-v1.0.0.apk) · [Setup and limitations](https://alvinsaju9-hub.github.io/#gameguard)
 
+## [AS Utility Lite](https://github.com/alvinsaju9-hub/AS-Utility-Lite)
+
+Native Java dashboard for Android 6.0 and newer: supported screen lock, power menu, media volume, flashlight and battery/device information. Free, offline and MIT licensed. v1.1.1 passed Android API 27 and API 35 emulator install, launch and dashboard smoke checks; physical-device controls remain unverified. The signed APK has been built, but the official public release is pending. [Read the setup and safety guide](https://alvinsaju9-hub.github.io/#utility) before using the lock or power menu.
+
 ## Try these in your browser
 
 - [FileWatch Lite demo](https://alvinsaju9-hub.github.io/#filewatch-demo) — Copy a sample file and see why it shows up as new.
@@ -49,3 +62,7 @@ These demos run in the browser without uploading files or running Python.
 | Application security | [Why a timeout alone can’t protect your files](https://github.com/alvinsaju9-hub/AutoRefactor-AI/blob/main/SECURITY.md) |
 
 I’m also learning the basics of Linux and networking so I can understand how to protect the apps I build.
+
+---
+
+*Alvin Saju* · [AS Workshop](https://alvinsaju9-hub.github.io/#showcase) · [Customize the portfolio](https://alvinsaju9-hub.github.io/#customize)
