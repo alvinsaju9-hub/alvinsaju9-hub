@@ -26,6 +26,12 @@ I found a case where FileWatch could say “No changes” after an edit. If a sn
 
 [Try the Windows demo](https://github.com/alvinsaju9-hub/FileWatch-Lite#try-it-on-windows) · [Read the tests](https://github.com/alvinsaju9-hub/FileWatch-Lite/blob/main/test_filewatch.py)
 
+## [AS Game Guard Lite](https://alvinsaju9-hub.github.io/#gameguard)
+
+A tiny, free Android helper for reducing accidental game exits using built-in phone settings. It includes a local PIN-protected control panel, Quick Settings shortcut and game launcher. No ads, internet permission, game modifications or root. Android 8.0+; closed source. The APK and PIN logic have been verified; device testing is pending.
+
+[Download APK](https://alvinsaju9-hub.github.io/downloads/ASGameGuardLite-v1.0.0.apk) · [Setup and limitations](https://alvinsaju9-hub.github.io/#gameguard)
+
 ## Try these in your browser
 
 - [FileWatch Lite demo](https://alvinsaju9-hub.github.io/#filewatch-demo) — Copy a sample file and see why it shows up as new.
