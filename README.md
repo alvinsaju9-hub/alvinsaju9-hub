@@ -12,18 +12,11 @@ I want my projects to be easy to try. I write down the steps, include a small ex
 
 [![Python checks](https://github.com/alvinsaju9-hub/AutoRefactor-AI/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/alvinsaju9-hub/AutoRefactor-AI/actions/workflows/checks.yml) · Python 3.12 · Streamlit · Groq
 
-When I first built AutoRefactor, it ran each fix the AI suggested before I could read it. That made me rethink how the app worked. Now it shows me the changes line by line, and I can decide what to test.
+I used to run AI suggestions before reading them. Now I can paste two versions of a function and compare them without an API key. If I want a second opinion, I can ask Groq. The web app never runs either version.
 
-Here’s one example from the score calculator.
+One example I like is an average score with no scores to average. Returning zero avoids a crash, but does zero mean the same thing as “no results”? That’s the sort of question I want to catch before I keep a change.
 
-```diff
-- avg = sum(numbers) / len(numbers)
-+ avg = sum(numbers) / len(numbers) if numbers else 0.0
-```
-
-This fixes the crash when the list is empty. The example still fails if the title is missing. I wrote about [what the fix missed and why I review suggestions first](https://github.com/alvinsaju9-hub/AutoRefactor-AI/blob/main/docs/security-design.md).
-
-[Explore the code](https://github.com/alvinsaju9-hub/AutoRefactor-AI/blob/main/app.py) · [Read the security changes](https://github.com/alvinsaju9-hub/AutoRefactor-AI/commit/8949263f13ada8c9096bb50571d9d6a1d952ee17) · [Try the app locally](https://github.com/alvinsaju9-hub/AutoRefactor-AI#quick-start)
+[Try the three examples](https://alvinsaju9-hub.github.io/#autorefactor-demo) · [Run it locally](https://github.com/alvinsaju9-hub/AutoRefactor-AI#quick-start) · [Read the code](https://github.com/alvinsaju9-hub/AutoRefactor-AI/blob/main/app.py) · [Why I separated testing](https://github.com/alvinsaju9-hub/AutoRefactor-AI/blob/main/docs/security-design.md)
 
 ## [FileWatch Lite](https://github.com/alvinsaju9-hub/FileWatch-Lite)
 
@@ -38,7 +31,7 @@ I found a case where FileWatch could say “No changes” after an edit. If a sn
 - [FileWatch Lite demo](https://alvinsaju9-hub.github.io/#filewatch-demo) — Copy a sample file and see why it shows up as new.
 - [Python review quiz](https://alvinsaju9-hub.github.io/#python-quiz) — Guess what six short Python examples do, then check the explanations.
 
-Both demos run in the browser without uploading files or running Python.
+These demos run in the browser without uploading files or running Python.
 
 ## What I’m working on
 
